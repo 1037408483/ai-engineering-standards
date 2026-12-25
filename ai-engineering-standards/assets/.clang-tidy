@@ -1,0 +1,5 @@
+# Conservative C++11 baseline. Validate against pinned version and compile_commands.json.
+Checks: '-*,clang-analyzer-*,bugprone-use-after-move,bugprone-suspicious-semicolon,bugprone-sizeof-expression,bugprone-integer-division,performance-for-range-copy,readability-braces-around-statements'
+WarningsAsErrors: ''
+HeaderFilterRegex: '.*'
+FormatStyle: file

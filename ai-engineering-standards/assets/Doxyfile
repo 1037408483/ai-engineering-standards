@@ -1,0 +1,22 @@
+# Internal documentation baseline; set actual project paths.
+PROJECT_NAME           = "Software Project"
+OUTPUT_DIRECTORY       = build/docs-internal
+INPUT                  = include src
+FILE_PATTERNS          = *.h *.hpp *.hh *.hxx *.c *.cc *.cpp *.cxx
+RECURSIVE              = YES
+EXCLUDE_PATTERNS       = */third_party/* */vendor/* */generated/* */build/* */moc_* */ui_* */qrc_* */.git/*
+INPUT_ENCODING         = UTF-8
+OUTPUT_LANGUAGE        = Chinese
+EXTRACT_ALL            = NO
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_NO_PARAMDOC       = YES
+WARN_LOGFILE           = build/docs-internal/doxygen-warnings.log
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+SOURCE_BROWSER         = NO
+INLINE_SOURCES         = NO
+# Review warnings and fail meaningful missing or incorrect docs. Public docs require separately reviewed scope.
